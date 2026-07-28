@@ -1,0 +1,208 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DAVID\\Desktop\\PruebaSimulacion\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DAAF546E-22B5-4B24-A8E6-D2C5A8017B23}|PruebaSimulacion\\PruebaSimulacion.csproj|c:\\users\\david\\desktop\\pruebasimulacion\\pruebasimulacion\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAAF546E-22B5-4B24-A8E6-D2C5A8017B23}|PruebaSimulacion\\PruebaSimulacion.csproj|solutionrelative:pruebasimulacion\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAAF546E-22B5-4B24-A8E6-D2C5A8017B23}|PruebaSimulacion\\PruebaSimulacion.csproj|c:\\users\\david\\desktop\\pruebasimulacion\\pruebasimulacion\\interfaz\\iproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAAF546E-22B5-4B24-A8E6-D2C5A8017B23}|PruebaSimulacion\\PruebaSimulacion.csproj|solutionrelative:pruebasimulacion\\interfaz\\iproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAAF546E-22B5-4B24-A8E6-D2C5A8017B23}|PruebaSimulacion\\PruebaSimulacion.csproj|c:\\users\\david\\desktop\\pruebasimulacion\\pruebasimulacion\\controllers\\porduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAAF546E-22B5-4B24-A8E6-D2C5A8017B23}|PruebaSimulacion\\PruebaSimulacion.csproj|solutionrelative:pruebasimulacion\\controllers\\porduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAAF546E-22B5-4B24-A8E6-D2C5A8017B23}|PruebaSimulacion\\PruebaSimulacion.csproj|c:\\users\\david\\desktop\\pruebasimulacion\\pruebasimulacion\\dtos\\crearprodctodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAAF546E-22B5-4B24-A8E6-D2C5A8017B23}|PruebaSimulacion\\PruebaSimulacion.csproj|solutionrelative:pruebasimulacion\\dtos\\crearprodctodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAAF546E-22B5-4B24-A8E6-D2C5A8017B23}|PruebaSimulacion\\PruebaSimulacion.csproj|c:\\users\\david\\desktop\\pruebasimulacion\\pruebasimulacion\\data\\productdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAAF546E-22B5-4B24-A8E6-D2C5A8017B23}|PruebaSimulacion\\PruebaSimulacion.csproj|solutionrelative:pruebasimulacion\\data\\productdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAAF546E-22B5-4B24-A8E6-D2C5A8017B23}|PruebaSimulacion\\PruebaSimulacion.csproj|c:\\users\\david\\desktop\\pruebasimulacion\\pruebasimulacion\\dtos\\actualizarproductodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAAF546E-22B5-4B24-A8E6-D2C5A8017B23}|PruebaSimulacion\\PruebaSimulacion.csproj|solutionrelative:pruebasimulacion\\dtos\\actualizarproductodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAAF546E-22B5-4B24-A8E6-D2C5A8017B23}|PruebaSimulacion\\PruebaSimulacion.csproj|c:\\users\\david\\desktop\\pruebasimulacion\\pruebasimulacion\\dtos\\propudctfilterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAAF546E-22B5-4B24-A8E6-D2C5A8017B23}|PruebaSimulacion\\PruebaSimulacion.csproj|solutionrelative:pruebasimulacion\\dtos\\propudctfilterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAAF546E-22B5-4B24-A8E6-D2C5A8017B23}|PruebaSimulacion\\PruebaSimulacion.csproj|c:\\users\\david\\desktop\\pruebasimulacion\\pruebasimulacion\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAAF546E-22B5-4B24-A8E6-D2C5A8017B23}|PruebaSimulacion\\PruebaSimulacion.csproj|solutionrelative:pruebasimulacion\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAAF546E-22B5-4B24-A8E6-D2C5A8017B23}|PruebaSimulacion\\PruebaSimulacion.csproj|c:\\users\\david\\desktop\\pruebasimulacion\\pruebasimulacion\\helpers\\leerconfiguracion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAAF546E-22B5-4B24-A8E6-D2C5A8017B23}|PruebaSimulacion\\PruebaSimulacion.csproj|solutionrelative:pruebasimulacion\\helpers\\leerconfiguracion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAAF546E-22B5-4B24-A8E6-D2C5A8017B23}|PruebaSimulacion\\PruebaSimulacion.csproj|c:\\users\\david\\desktop\\pruebasimulacion\\pruebasimulacion\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DAAF546E-22B5-4B24-A8E6-D2C5A8017B23}|PruebaSimulacion\\PruebaSimulacion.csproj|solutionrelative:pruebasimulacion\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\DAVID\\Desktop\\PruebaSimulacion\\PruebaSimulacion\\Program.cs",
+              "RelativeDocumentMoniker": "PruebaSimulacion\\Program.cs",
+              "ToolTip": "C:\\Users\\DAVID\\Desktop\\PruebaSimulacion\\PruebaSimulacion\\Program.cs",
+              "RelativeToolTip": "PruebaSimulacion\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAkwAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-27T17:57:58.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ActualizarProductoDto.cs",
+              "DocumentMoniker": "C:\\Users\\DAVID\\Desktop\\PruebaSimulacion\\PruebaSimulacion\\Dtos\\ActualizarProductoDto.cs",
+              "RelativeDocumentMoniker": "PruebaSimulacion\\Dtos\\ActualizarProductoDto.cs",
+              "ToolTip": "C:\\Users\\DAVID\\Desktop\\PruebaSimulacion\\PruebaSimulacion\\Dtos\\ActualizarProductoDto.cs",
+              "RelativeToolTip": "PruebaSimulacion\\Dtos\\ActualizarProductoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-27T17:13:33.604Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Iproduct.cs",
+              "DocumentMoniker": "C:\\Users\\DAVID\\Desktop\\PruebaSimulacion\\PruebaSimulacion\\Interfaz\\Iproduct.cs",
+              "RelativeDocumentMoniker": "PruebaSimulacion\\Interfaz\\Iproduct.cs",
+              "ToolTip": "C:\\Users\\DAVID\\Desktop\\PruebaSimulacion\\PruebaSimulacion\\Interfaz\\Iproduct.cs",
+              "RelativeToolTip": "PruebaSimulacion\\Interfaz\\Iproduct.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAlwAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-27T17:04:18.358Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Porduct.cs",
+              "DocumentMoniker": "C:\\Users\\DAVID\\Desktop\\PruebaSimulacion\\PruebaSimulacion\\Controllers\\Porduct.cs",
+              "RelativeDocumentMoniker": "PruebaSimulacion\\Controllers\\Porduct.cs",
+              "ToolTip": "C:\\Users\\DAVID\\Desktop\\PruebaSimulacion\\PruebaSimulacion\\Controllers\\Porduct.cs",
+              "RelativeToolTip": "PruebaSimulacion\\Controllers\\Porduct.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-27T16:15:07.732Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CrearProdctoDto.cs",
+              "DocumentMoniker": "C:\\Users\\DAVID\\Desktop\\PruebaSimulacion\\PruebaSimulacion\\Dtos\\CrearProdctoDto.cs",
+              "RelativeDocumentMoniker": "PruebaSimulacion\\Dtos\\CrearProdctoDto.cs",
+              "ToolTip": "C:\\Users\\DAVID\\Desktop\\PruebaSimulacion\\PruebaSimulacion\\Dtos\\CrearProdctoDto.cs",
+              "RelativeToolTip": "PruebaSimulacion\\Dtos\\CrearProdctoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-27T16:14:09.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PropudctFilterDTO.cs",
+              "DocumentMoniker": "C:\\Users\\DAVID\\Desktop\\PruebaSimulacion\\PruebaSimulacion\\Dtos\\PropudctFilterDTO.cs",
+              "RelativeDocumentMoniker": "PruebaSimulacion\\Dtos\\PropudctFilterDTO.cs",
+              "ToolTip": "C:\\Users\\DAVID\\Desktop\\PruebaSimulacion\\PruebaSimulacion\\Dtos\\PropudctFilterDTO.cs",
+              "RelativeToolTip": "PruebaSimulacion\\Dtos\\PropudctFilterDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-27T15:57:41.89Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\DAVID\\Desktop\\PruebaSimulacion\\PruebaSimulacion\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "PruebaSimulacion\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\DAVID\\Desktop\\PruebaSimulacion\\PruebaSimulacion\\Models\\Product.cs",
+              "RelativeToolTip": "PruebaSimulacion\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-27T15:55:53.087Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductData.cs",
+              "DocumentMoniker": "C:\\Users\\DAVID\\Desktop\\PruebaSimulacion\\PruebaSimulacion\\Data\\ProductData.cs",
+              "RelativeDocumentMoniker": "PruebaSimulacion\\Data\\ProductData.cs",
+              "ToolTip": "C:\\Users\\DAVID\\Desktop\\PruebaSimulacion\\PruebaSimulacion\\Data\\ProductData.cs",
+              "RelativeToolTip": "PruebaSimulacion\\Data\\ProductData.cs",
+              "ViewState": "AgIAAHwAAAAAAAAAAAAmwIMAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-27T15:52:11.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LeerConfiguracion.cs",
+              "DocumentMoniker": "C:\\Users\\DAVID\\Desktop\\PruebaSimulacion\\PruebaSimulacion\\Helpers\\LeerConfiguracion.cs",
+              "RelativeDocumentMoniker": "PruebaSimulacion\\Helpers\\LeerConfiguracion.cs",
+              "ToolTip": "C:\\Users\\DAVID\\Desktop\\PruebaSimulacion\\PruebaSimulacion\\Helpers\\LeerConfiguracion.cs",
+              "RelativeToolTip": "PruebaSimulacion\\Helpers\\LeerConfiguracion.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAcwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-27T15:49:27.886Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\DAVID\\Desktop\\PruebaSimulacion\\PruebaSimulacion\\appsettings.json",
+              "RelativeDocumentMoniker": "PruebaSimulacion\\appsettings.json",
+              "ToolTip": "C:\\Users\\DAVID\\Desktop\\PruebaSimulacion\\PruebaSimulacion\\appsettings.json",
+              "RelativeToolTip": "PruebaSimulacion\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-27T15:46:27.435Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1023,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
